@@ -10,6 +10,7 @@ _SMALL_PRIMES = (
 
 
 def count_primes(n: int) -> int:
+    """Return pi(n) using Lehmer's phi(x, a) recurrence with mod-30030 wheel and P2 bytearray.count."""
     if n < 2:
         return 0
     if n < 100:
